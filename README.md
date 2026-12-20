@@ -1,6 +1,6 @@
 # Station abyssale pour Polaris
 
-[Visiter la station en ligne](https://polaris-station.sleek-chime-8666.chatgpt.site/) · [Voir la publication v1.0.0](https://github.com/lbuisson/Polaris-Station-Bubu/releases/tag/v1.0.0)
+[Visiter la station en ligne](https://polaris-station.sleek-chime-8666.chatgpt.site/) 
 
 [![La station et la plaine abyssale vues depuis le nord-est](station.jpg)](https://polaris-station.sleek-chime-8666.chatgpt.site/)
 
