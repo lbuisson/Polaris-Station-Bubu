@@ -1,0 +1,15 @@
+{
+  "id": "polaris-station",
+  "title": "Station abyssale pour Polaris",
+  "description": "Six ponts jouables, 14 véhicules et deux macros MJ pour Polaris 3.1. Après activation, ouvrez Configurer les options puis Importer la station.",
+  "version": "1.0.0",
+  "authors": [{"name": "Laurent Buisson (bubu)"}],
+  "compatibility": {"minimum": "14", "verified": "14.371", "maximum": "14"},
+  "relationships": {"systems": [{"id": "polaris31", "type": "system"}]},
+  "esmodules": ["cadrage.js", "station.mjs"],
+  "url": "https://github.com/lbuisson/Polaris-Station-Bubu",
+  "manifest": "https://github.com/lbuisson/Polaris-Station-Bubu/releases/latest/download/module.json",
+  "download": "https://github.com/lbuisson/Polaris-Station-Bubu/releases/download/v1.0.0/Polaris-Station-Bubu-1.0.0.zip",
+  "bugs": "https://github.com/lbuisson/Polaris-Station-Bubu/issues",
+  "changelog": "https://github.com/lbuisson/Polaris-Station-Bubu/releases/tag/v1.0.0"
+}
