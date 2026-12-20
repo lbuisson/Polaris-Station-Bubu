@@ -2,6 +2,8 @@
 
 [Visiter la station en ligne](https://polaris-station.sleek-chime-8666.chatgpt.site/) 
 
+[💗 Soutenir mon travail sur GitHub Sponsors](https://github.com/sponsors/lbuisson?utm_source=chatgpt.com)
+
 [![La station et la plaine abyssale vues depuis le nord-est](station.jpg)](https://polaris-station.sleek-chime-8666.chatgpt.site/)
 
 Six ponts jouables dans **Foundry VTT 14** avec le système **Polaris 3.1** (`polaris31`). Explorez les 341 espaces depuis le garage des Titan jusqu’à la passerelle de commandement. La visite en ligne est accessible à toute personne disposant du lien, sans compte GitHub ni installation de Foundry.
@@ -57,6 +59,4 @@ Les six plans utilisent le même repère à **64 pixels par mètre**. Le cadrage
 
 Création communautaire indépendante de Laurent Buisson (bubu). Visuels, développement et documentation réalisés avec l’aide de l’IA. Projet sans affiliation officielle avec les éditeurs de Polaris et de Foundry VTT.
 
-La station vous plaît ? Vous pouvez soutenir le travail de Laurent sur Polaris.
-
-[♡ Soutenir sur GitHub Sponsors](https://github.com/sponsors/lbuisson)
+[💗 Soutenir mon travail sur GitHub Sponsors](https://github.com/sponsors/lbuisson?utm_source=chatgpt.com)
