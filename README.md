@@ -56,3 +56,7 @@ Les six plans utilisent le même repère à **64 pixels par mètre**. Le cadrage
 ### Station et module Foundry VTT
 
 Création communautaire indépendante de Laurent Buisson (bubu). Visuels, développement et documentation réalisés avec l’aide de l’IA. Projet sans affiliation officielle avec les éditeurs de Polaris et de Foundry VTT.
+
+La station vous plaît ? Vous pouvez soutenir le travail de Laurent sur Polaris.
+
+[♡ Soutenir sur GitHub Sponsors](https://github.com/sponsors/lbuisson)
