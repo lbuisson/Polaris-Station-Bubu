@@ -1,7 +1,7 @@
 {
   "id": "polaris-station",
   "title": "Station abyssale pour Polaris",
-  "description": "Six ponts jouables, 14 véhicules et deux macros MJ pour Polaris 3.1. Après activation, ouvrez Configurer les options puis Importer la station.",
+  "description": "Six ponts jouables, 14 véhicules et deux macros MJ pour Polaris 3.1. Après activation, ouvrez Configurer les options puis Importer la station.<p><strong>Univers de Polaris</strong><br><strong>Polaris</strong>, un jeu de rôle de Philippe TESSIER.<br>© 2016 Black Book Editions - Tous droits réservés.</p>",
   "version": "1.0.0",
   "authors": [{"name": "Laurent Buisson (bubu)"}],
   "compatibility": {"minimum": "14", "verified": "14.371", "maximum": "14"},

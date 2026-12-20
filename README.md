@@ -46,4 +46,13 @@ Les six plans utilisent le même repère à **64 pixels par mètre**. Le cadrage
 
 [Signaler un problème](https://github.com/lbuisson/Polaris-Station-Bubu/issues) en précisant le pont, l’action et les versions de Foundry et de Polaris.
 
+## Crédits
+
+### Univers de Polaris
+
+**Polaris**, un jeu de rôle de Philippe TESSIER.\
+© 2016 Black Book Editions - Tous droits réservés.
+
+### Station et module Foundry VTT
+
 Création communautaire indépendante de Laurent Buisson (bubu). Visuels, développement et documentation réalisés avec l’aide de l’IA. Projet sans affiliation officielle avec les éditeurs de Polaris et de Foundry VTT.
