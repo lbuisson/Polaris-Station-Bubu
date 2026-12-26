@@ -1,4 +1,4 @@
-# Station abyssale pour Polaris
+# Polaris-Station-Abyssale-Bubu
 
 [Visiter la station en ligne](https://polaris-station.sleek-chime-8666.chatgpt.site/) 
 
@@ -19,15 +19,28 @@ Le MJ ou l’administrateur du serveur installe le module une seule fois. Les jo
 https://github.com/lbuisson/Polaris-Station-Bubu/releases/latest/download/module.json
 ```
 
-3. Attendez la fin du téléchargement (environ 1 Go). Dans un monde **Polaris 3.1**, ouvrez **Gérer les modules**, activez **Station abyssale pour Polaris** et enregistrez. Si vous avez les compendiums Polaris, activez-les avant l’import pour utiliser leurs fiches de véhicules. Les six modèles disposent aussi de fiches de secours.
-4. En MJ, ouvrez **Configurer les options → Station abyssale pour Polaris → Importer la station**, puis **Importer les six ponts**.
+3. Attendez la fin du téléchargement (environ 1 Go). Dans un monde **Polaris 3.1**, ouvrez **Gérer les modules**, activez **Polaris-Station-Abyssale-Bubu** et enregistrez. Si vous avez les compendiums Polaris, activez-les avant l’import pour utiliser leurs fiches de véhicules. Les six modèles disposent aussi de fiches de secours.
+4. En MJ, ouvrez **Configurer les options → Polaris-Station-Abyssale-Bubu → Importer la station**, puis **Importer les six ponts**.
 5. Ouvrez le dossier **polaris-station** dans les scènes. Glissez les macros **Polaris · Convoyer un véhicule** et **Polaris · Changer de pont** sur votre barre de raccourcis.
 
 Le module intègre le cadrage et l’arrimage. Laissez-le installé et actif pour conserver les ressources des scènes et les macros. Le ZIP et le manifeste figurent aussi dans la [dernière publication](https://github.com/lbuisson/Polaris-Station-Bubu/releases/latest). Les archives automatiques « Source code » de GitHub contiennent uniquement les fichiers du dépôt de diffusion.
 
-### Station déjà installée manuellement
+### Mettre à jour une station existante
 
-Sauvegardez le monde avant tout changement. Conservez les anciens fichiers sous `assets/POLARIS/polaris-station` tant que les scènes les utilisent. Le nouvel import reconnaît les ponts existants et conserve leurs chemins. Il peut remplacer un ancien Néolith diplomatique par la corvette au N4. Désactivez l’ancien module de vue séparé si vous activez cette édition intégrée. Pour essayer l’installation autonome, utilisez un monde neuf.
+Sauvegardez le monde et ramenez les navires à quai avant de fermer la partie. Dans **Modules complémentaires**, mettez à jour le module existant. Son nom affiché change, son identifiant `polaris-station` et son manifeste restent les mêmes. En MJ, relancez **Importer les six ponts** une fois pour actualiser les scènes. Vérifiez vos aménagements aux points d’arrimage des N2, N4 et N5. Les éléments gérés par la station à ces emplacements sont remplacés.
+
+Pour une installation manuelle antérieure au manifeste, gardez les ressources sous `assets/POLARIS/polaris-station` et désactivez l’ancien module de vue séparé. Le test de migration concerne la version 1.0.0 installée par manifeste.
+
+### Galeries de la version 1.1.0
+
+Les tunnels restent droits jusqu’à leur tête mobile. Le coude terminal permet de rejoindre un sas à bâbord, à tribord ou sur le dessus. Chaque poste a une orientation définie.
+
+| Niveau | Portée droite | Raccord terminal |
+| --- | ---: | --- |
+| N2 · fret | 77 m | Néolith à bâbord |
+| N2 · voyageurs | 95 m | Vestal par le dessus |
+| N4 · ambassades | 117 m | Frégate Sirène à tribord, au milieu de sa coque de 125 m |
+| N5 · chasseurs | 49 m | Deux bras dorsaux dans le hangar des Remora |
 
 ## En jeu
 
@@ -37,12 +50,12 @@ Les six plans utilisent le même repère à **64 pixels par mètre**. Le cadrage
 | --- | --- |
 | N6 | Commandement, sécurité, entraînement et infirmerie |
 | N5 | Quartiers des officiers, sas des armures et hangar des quatre Remora |
-| N4 | Ambassades, salle de bal, arène aquatique et corvette diplomatique |
+| N4 | Ambassades, salle de bal, arène aquatique et frégate Sirène |
 | N3 | Habitations, boutiques, bains et clinique |
 | N2 | Port, capitainerie, cale sèche, Néolith, Vestal et Swordfish |
 | N1 | Machines, ateliers, conduites et rampe des six Titan |
 
-**Convoyage.** Sélectionnez un véhicule à son poste. Dégagez le trajet. Fermez la porte du manchon pour le Néolith, le Vestal ou la corvette, ou ouvrez les portes traversées pour les autres véhicules. Lancez la macro et attendez l’arrêt avant le retour. Pour l’arrimage manuel, relâchez le pion à 75 cm ou moins de son poste libre avec les sas dans la bonne position.
+**Convoyage.** Sélectionnez un véhicule à son poste. Dégagez le trajet. Fermez la porte du manchon pour le Néolith, le Vestal ou la Sirène, ou ouvrez les portes traversées pour les autres véhicules. Lancez la macro et attendez l’arrêt avant le retour. Pour l’arrimage manuel, relâchez le pion à 75 cm ou moins de son poste libre avec les sas dans la bonne position.
 
 **Transfert.** Sélectionnez un personnage dans une cabine A ou B ou sur un palier S1 ou S2. Ouvrez les portes nécessaires aux deux niveaux. Lancez la macro de changement de pont et choisissez le niveau voisin.
 
