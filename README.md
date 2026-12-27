@@ -33,17 +33,17 @@ Le module intègre le cadrage et l’arrimage. Laissez-le installé et actif pou
 
 ### Mettre à jour une station existante
 
-Sauvegardez le monde et ramenez les navires à quai avant de fermer la partie. Dans **Modules complémentaires**, mettez à jour le module existant. Son nom affiché change, son identifiant `polaris-station` et son manifeste restent les mêmes. En MJ, relancez **Importer les six ponts** une fois pour actualiser les scènes. Vérifiez vos aménagements aux points d’arrimage des N2, N4 et N5. Les éléments gérés par la station à ces emplacements sont remplacés.
+Sauvegardez le monde et ramenez les véhicules à leur poste avant de fermer la partie. Dans **Modules complémentaires**, mettez à jour le module existant. Son identifiant `polaris-station` et son manifeste restent les mêmes. En MJ, relancez **Importer les six ponts** une fois pour actualiser les scènes. Vérifiez vos aménagements aux points d’arrimage des N1, N2 et N4. Les éléments gérés par la station à ces emplacements sont remplacés.
 
-Pour une installation manuelle antérieure au manifeste, gardez les ressources sous `assets/POLARIS/polaris-station` et désactivez l’ancien module de vue séparé. Le test de migration concerne la version 1.0.0 installée par manifeste.
+Pour une installation manuelle antérieure au manifeste, gardez les ressources sous `assets/POLARIS/polaris-station` et désactivez l’ancien module de vue séparé. Depuis la 1.0.0, passez par la [version 1.1.0](https://github.com/lbuisson/Polaris-Station-Bubu/releases/tag/v1.1.0) et importez ses scènes avant de passer à la 1.2.0.
 
-### Galeries de la version 1.1.0
+### Galeries de la version 1.2.0
 
 Les tunnels restent droits jusqu’à leur tête mobile. Le coude terminal permet de rejoindre un sas à bâbord, à tribord ou sur le dessus. Chaque poste a une orientation définie.
 
 | Niveau | Portée droite | Raccord terminal |
 | --- | ---: | --- |
-| N2 · fret | 77 m | Néolith à bâbord |
+| N2 · fret | 117 m | Néolith à bâbord |
 | N2 · voyageurs | 95 m | Vestal par le dessus |
 | N4 · ambassades | 117 m | Frégate Sirène à tribord, au milieu de sa coque de 125 m |
 | N5 · chasseurs | 49 m | Deux bras dorsaux dans le hangar des Remora |
@@ -66,6 +66,37 @@ Les six plans utilisent le même repère à **64 pixels par mètre**. Le cadrage
 **Transfert.** Sélectionnez un personnage dans une cabine A ou B ou sur un palier S1 ou S2. Ouvrez les portes nécessaires aux deux niveaux. Lancez la macro de changement de pont et choisissez le niveau voisin.
 
 [Signaler un problème](https://github.com/lbuisson/Polaris-Station-Bubu/issues) en précisant le pont, l’action et les versions de Foundry et de Polaris.
+
+## Journal des modifications
+
+### 1.2.0 — 27 décembre 2026
+
+**Nouveautés**
+
+- Explorez les trois vues 4K de la station depuis le nord-est, le sud et les quais. Les six plans et la visite présentent les mêmes postes d’arrimage.
+- À la première ouverture après la mise à jour, chaque MJ peut lire les nouveautés. Pour les retrouver hors ligne, ouvrez Configurer les options → Polaris-Station-Abyssale-Bubu → Journal des modifications.
+
+**Améliorations**
+
+- Au N1, le garage débouche directement sur l’aire circulaire. Deux Titan sont au garage, deux sur la plateforme et deux près des mines.
+- Le Néolith au N2 et la Sirène au N4 disposent chacun d’une galerie droite de 117 m au nord. Les deux manchons rejoignent des flancs opposés. Le sas des armures du N4 est au sud.
+
+**Migration et mise à jour**
+
+- Sauvegardez le monde et ramenez les véhicules à leur poste avant la mise à jour. Depuis la 1.1.0, mettez le module à jour puis lancez Importer les six ponts en MJ. Vérifiez vos aménagements aux N1, N2 et N4. Les murs et tuiles de la station y sont adaptés.
+- Depuis la 1.0.0, importez d’abord les ponts avec la 1.1.0. L’ouverture du journal ne modifie aucune scène.
+
+**Compatibilité**
+
+- Foundry VTT 14.371 et système Polaris 3.1 (polaris31). Les compendiums de véhicules sont facultatifs. Les personnalisations des zones déplacées restent à vérifier dans chaque monde.
+
+### 1.1.0 — 26 décembre 2026
+
+- Les galeries d’arrimage deviennent rectilignes. La frégate Sirène accueille les délégations au N4.
+
+### 1.0.0 — 20 décembre 2026 (date Git)
+
+- Première installation par manifeste avec les six ponts, le cadrage intégré et les macros de déplacement.
 
 ## Crédits
 

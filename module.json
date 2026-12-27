@@ -1,8 +1,8 @@
 {
   "id": "polaris-station",
   "title": "Polaris-Station-Abyssale-Bubu",
-  "description": "Six ponts jouables, 14 véhicules et deux macros MJ. Galeries droites et frégate Sirène. Pour actualiser les scènes, ouvrez Configurer les options puis Importer la station.<p><strong>Univers de Polaris</strong><br><strong>Polaris</strong>, un jeu de rôle de Philippe TESSIER.<br>© 2016 Black Book Editions - Tous droits réservés.</p>",
-  "version": "1.1.0",
+  "description": "Six ponts jouables, 14 véhicules et deux macros MJ. Trois vues 4K, galeries nord superposées et journal des modifications pour le MJ. Pour actualiser les scènes, ouvrez Configurer les options puis Importer la station.<p><strong>Univers de Polaris</strong><br><strong>Polaris</strong>, un jeu de rôle de Philippe TESSIER.<br>© 2016 Black Book Editions - Tous droits réservés.</p>",
+  "version": "1.2.0",
   "authors": [
     {
       "name": "Laurent Buisson (bubu)"
@@ -23,11 +23,12 @@
   },
   "esmodules": [
     "cadrage.js",
-    "station.mjs"
+    "station.mjs",
+    "journal.mjs"
   ],
   "url": "https://github.com/lbuisson/Polaris-Station-Bubu",
   "manifest": "https://github.com/lbuisson/Polaris-Station-Bubu/releases/latest/download/module.json",
-  "download": "https://github.com/lbuisson/Polaris-Station-Bubu/releases/download/v1.1.0/Polaris-Station-Abyssale-Bubu-1.1.0.zip",
+  "download": "https://github.com/lbuisson/Polaris-Station-Bubu/releases/download/v1.2.0/Polaris-Station-Abyssale-Bubu-1.2.0.zip",
   "bugs": "https://github.com/lbuisson/Polaris-Station-Bubu/issues",
-  "changelog": "https://github.com/lbuisson/Polaris-Station-Bubu/releases/tag/v1.1.0"
+  "changelog": "https://github.com/lbuisson/Polaris-Station-Bubu/releases/tag/v1.2.0"
 }
