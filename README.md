@@ -1,5 +1,11 @@
 # Polaris-Station-Abyssale-Bubu
 
+<!-- Polaris-Stats-Bubu · Conserver ce bloc lors des mises à jour. Avant toute suppression de publication, suivre https://github.com/lbuisson/Polaris-Stats-Bubu/blob/main/MAINTENANCE.md -->
+[![Téléchargements ZIP cumulés](https://raw.githubusercontent.com/lbuisson/Polaris-Stats-Bubu/main/badges/station-total.svg)](https://github.com/lbuisson/Polaris-Stats-Bubu#classement-des-modules) [![Téléchargements ZIP de la version actuelle](https://raw.githubusercontent.com/lbuisson/Polaris-Stats-Bubu/main/badges/station-version.svg)](https://github.com/lbuisson/Polaris-Stats-Bubu#classement-des-modules) [![Nouveaux téléchargements ZIP sur 30 jours](https://raw.githubusercontent.com/lbuisson/Polaris-Stats-Bubu/main/badges/station-30j.svg)](https://github.com/lbuisson/Polaris-Stats-Bubu#classement-des-modules)
+
+[Statistiques et historique des téléchargements](https://github.com/lbuisson/Polaris-Stats-Bubu#readme) · Relevé quotidien des ZIP, mises à jour comprises.
+<!-- /Polaris-Stats-Bubu -->
+
 [Visiter la station en ligne](https://polaris-station.sleek-chime-8666.chatgpt.site/) 
 
 [💗 Soutenir mon travail sur GitHub Sponsors](https://github.com/sponsors/lbuisson?utm_source=chatgpt.com)
