@@ -33,11 +33,13 @@ Le module intègre le cadrage et l’arrimage. Laissez-le installé et actif pou
 
 ### Mettre à jour une station existante
 
-Sauvegardez le monde et ramenez les véhicules à leur poste avant de fermer la partie. Dans **Modules complémentaires**, mettez à jour le module existant. Son identifiant `polaris-station` et son manifeste restent les mêmes. En MJ, relancez **Importer les six ponts** une fois pour actualiser les scènes. Vérifiez vos aménagements aux points d’arrimage des N1, N2 et N4. Les éléments gérés par la station à ces emplacements sont remplacés.
+**Depuis la 1.2.0**, mettez à jour le module, puis rechargez le monde. Les scènes déjà importées sont conservées.
+
+**Depuis la 1.1.0**, sauvegardez le monde et ramenez les véhicules à leur poste avant de fermer la partie. Dans **Modules complémentaires**, mettez à jour le module existant. Son identifiant `polaris-station` et son manifeste restent les mêmes. En MJ, relancez **Importer les six ponts** une fois pour actualiser les scènes. Vérifiez vos aménagements aux points d’arrimage des N1, N2 et N4. Les éléments gérés par la station à ces emplacements sont remplacés.
 
 Pour une installation manuelle antérieure au manifeste, gardez les ressources sous `assets/POLARIS/polaris-station` et désactivez l’ancien module de vue séparé. Depuis la 1.0.0, passez par la [version 1.1.0](https://github.com/lbuisson/Polaris-Station-Bubu/releases/tag/v1.1.0) et importez ses scènes avant de passer à la 1.2.0.
 
-### Galeries de la version 1.2.0
+### Galeries de la version 1.2.1
 
 Les tunnels restent droits jusqu’à leur tête mobile. Le coude terminal permet de rejoindre un sas à bâbord, à tribord ou sur le dessus. Chaque poste a une orientation définie.
 
@@ -68,6 +70,21 @@ Les six plans utilisent le même repère à **64 pixels par mètre**. Le cadrage
 [Signaler un problème](https://github.com/lbuisson/Polaris-Station-Bubu/issues) en précisant le pont, l’action et les versions de Foundry et de Polaris.
 
 ## Journal des modifications
+
+### 1.2.1 — 27 décembre 2026
+
+**Corrections**
+
+- Les vignettes Foundry des N1, N2 et N4 reprennent les plans de jeu. Le garage débouche sur la plateforme et les galeries de la Sirène et du Néolith sont alignées au nord.
+
+**Migration et mise à jour**
+
+- Depuis la 1.2.0, mettez le module à jour puis rechargez le monde. Aucune réimportation des scènes ni migration des données n’est nécessaire.
+- Depuis la 1.1.0, sauvegardez le monde, ramenez les véhicules au poste et relancez Importer les six ponts après la mise à jour. Depuis la 1.0.0, passez d’abord par la 1.1.0.
+
+**Compatibilité**
+
+- Foundry VTT 14.371 et Polaris 3.1 (polaris31). Les compendiums de véhicules restent facultatifs.
 
 ### 1.2.0 — 27 décembre 2026
 
