@@ -14,6 +14,8 @@
 
 Six ponts jouables dans **Foundry VTT 14** avec le système **Polaris 3.1** (`polaris31`). Explorez les 341 espaces depuis le garage des Titan jusqu’à la passerelle de commandement. La visite en ligne est accessible à toute personne disposant du lien, sans compte GitHub ni installation de Foundry.
 
+**Version 1.2.2** · Le pion de la Sirène au N4 retrouve le cap du plan. [Lire les notes de version](https://github.com/lbuisson/Polaris-Station-Bubu/releases/tag/v1.2.2).
+
 ## Installer le module
 
 Le MJ ou l’administrateur du serveur installe le module une seule fois. Les joueurs rejoignent ensuite la partie normalement.
@@ -33,13 +35,13 @@ Le module intègre le cadrage et l’arrimage. Laissez-le installé et actif pou
 
 ### Mettre à jour une station existante
 
-**Depuis la 1.2.0**, mettez à jour le module, puis rechargez le monde. Les scènes déjà importées sont conservées.
+**Depuis la 1.2.0 ou la 1.2.1**, mettez à jour le module, puis rechargez le monde. Les scènes déjà importées sont conservées.
 
 **Depuis la 1.1.0**, sauvegardez le monde et ramenez les véhicules à leur poste avant de fermer la partie. Dans **Modules complémentaires**, mettez à jour le module existant. Son identifiant `polaris-station` et son manifeste restent les mêmes. En MJ, relancez **Importer les six ponts** une fois pour actualiser les scènes. Vérifiez vos aménagements aux points d’arrimage des N1, N2 et N4. Les éléments gérés par la station à ces emplacements sont remplacés.
 
 Pour une installation manuelle antérieure au manifeste, gardez les ressources sous `assets/POLARIS/polaris-station` et désactivez l’ancien module de vue séparé. Depuis la 1.0.0, passez par la [version 1.1.0](https://github.com/lbuisson/Polaris-Station-Bubu/releases/tag/v1.1.0) et importez ses scènes avant de passer à la 1.2.0.
 
-### Galeries de la version 1.2.1
+### Galeries et postes d’arrimage
 
 Les tunnels restent droits jusqu’à leur tête mobile. Le coude terminal permet de rejoindre un sas à bâbord, à tribord ou sur le dessus. Chaque poste a une orientation définie.
 
@@ -72,6 +74,22 @@ Les six plans utilisent le même repère à **64 pixels par mètre**. Le cadrage
 [Signaler un problème](https://github.com/lbuisson/Polaris-Station-Bubu/issues) en précisant le pont, l’action et les versions de Foundry et de Polaris.
 
 ## Journal des modifications
+
+### 1.2.2 — 28 décembre 2026
+
+**Corrections**
+
+- Au N4, la frégate Sirène présente sa proue vers le large et son flanc tribord au tunnel. Le pion correspond désormais au plan et à la vignette du pont. Il quitte le quai en marche avant et revient en marche arrière.
+- La fermeture du journal de la station permet au journal suivant de s’ouvrir et au MJ de relire les nouveautés dans la même session.
+
+**Migration et mise à jour**
+
+- Depuis la 1.2.0 ou la 1.2.1, terminez les manœuvres, mettez le module à jour et rechargez le monde. Aucune migration ni réimportation des scènes. Si le navigateur affiche encore l’ancien pion, forcez le rechargement de la page.
+- Depuis la 1.1.0, sauvegardez le monde, ramenez les véhicules au poste et relancez Importer les six ponts après la mise à jour. Depuis la 1.0.0, passez d’abord par la 1.1.0.
+
+**Compatibilité**
+
+- Foundry VTT 14.371 et Polaris 3.1 (polaris31, version 0.82.0). Les compendiums restent facultatifs. Le correctif concerne le pion fourni avec la station. Les illustrations personnalisées restent inchangées.
 
 ### 1.2.1 — 27 décembre 2026
 
