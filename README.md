@@ -6,7 +6,7 @@
 [Statistiques et historique des téléchargements](https://github.com/lbuisson/Github-Stats-Bubu#readme) · Relevé quotidien des ZIP, mises à jour comprises.
 <!-- /Github-Stats-Bubu -->
 
-[Visiter la station en ligne](https://polaris-station.sleek-chime-8666.chatgpt.site/) 
+[Visiter la station en ligne](https://polaris-station.sleek-chime-8666.chatgpt.site/) · [Fiche des six ponts en 4K](https://polaris-station.sleek-chime-8666.chatgpt.site/images/concept.png?v=station121-doc1)
 
 [💗 Soutenir mon travail sur GitHub Sponsors](https://github.com/sponsors/lbuisson?utm_source=chatgpt.com)
 
@@ -42,6 +42,8 @@ Pour une installation manuelle antérieure au manifeste, gardez les ressources s
 ### Galeries de la version 1.2.1
 
 Les tunnels restent droits jusqu’à leur tête mobile. Le coude terminal permet de rejoindre un sas à bâbord, à tribord ou sur le dessus. Chaque poste a une orientation définie.
+
+Les galeries nord du Néolith et de la Sirène ont une portée nominale de 117 m. Au N4, la porte intérieure est décalée de 6 m vers le large. Depuis cette porte, il reste 111 m jusqu’à la tête mobile. Le plancher du commandement se situe à 78 m au-dessus du N1.
 
 | Niveau | Portée droite | Raccord terminal |
 | --- | ---: | --- |
