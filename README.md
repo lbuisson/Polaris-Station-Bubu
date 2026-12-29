@@ -14,7 +14,7 @@
 
 Six ponts jouables dans **Foundry VTT 14** avec le système **Polaris 3.1** (`polaris31`). Explorez les 341 espaces depuis le garage des Titan jusqu’à la passerelle de commandement. La visite en ligne est accessible à toute personne disposant du lien, sans compte GitHub ni installation de Foundry.
 
-**Version 1.2.2** · Le pion de la Sirène au N4 retrouve le cap du plan. [Lire les notes de version](https://github.com/lbuisson/Polaris-Station-Bubu/releases/tag/v1.2.2).
+**Version 1.2.3** · Le MJ peut vérifier ses ponts avant import et reprendre les manœuvres au virage. [Lire les notes de version](https://github.com/lbuisson/Polaris-Station-Bubu/releases/tag/v1.2.3).
 
 ## Installer le module
 
@@ -35,11 +35,13 @@ Le module intègre le cadrage et l’arrimage. Laissez-le installé et actif pou
 
 ### Mettre à jour une station existante
 
-**Depuis la 1.2.0 ou la 1.2.1**, mettez à jour le module, puis rechargez le monde. Les scènes déjà importées sont conservées.
+**Depuis des scènes 1.2.x**, mettez à jour le module par son manifeste habituel et rechargez le monde. Aucun nouvel import nécessaire.
 
-**Depuis la 1.1.0**, sauvegardez le monde et ramenez les véhicules à leur poste avant de fermer la partie. Dans **Modules complémentaires**, mettez à jour le module existant. Son identifiant `polaris-station` et son manifeste restent les mêmes. En MJ, relancez **Importer les six ponts** une fois pour actualiser les scènes. Vérifiez vos aménagements aux points d’arrimage des N1, N2 et N4. Les éléments gérés par la station à ces emplacements sont remplacés.
+**Depuis les scènes 1.0.0 ou 1.1.0**, ramenez les véhicules à leur poste et sauvegardez le monde. Essayez la mise à jour sur une copie isolée. En MJ, ouvrez **Configurer les options → Polaris-Station-Abyssale-Bubu → Importer la station → Vérifier sans modifier**. Vérifiez le bilan. Si les ponts sont reconnus, lancez **Importer les six ponts**. Contrôlez les aménagements des N1, N2, N4 et N5 et le remplacement de la corvette standard par la Sirène. En cas de conflit, conservez vos personnalisations et demandez une reprise assistée. En cas d’interruption pendant l’écriture, restaurez la copie de sauvegarde. Ces consignes remplacent les étapes des anciens journaux.
 
-Pour une installation manuelle antérieure au manifeste, gardez les ressources sous `assets/POLARIS/polaris-station` et désactivez l’ancien module de vue séparé. Depuis la 1.0.0, passez par la [version 1.1.0](https://github.com/lbuisson/Polaris-Station-Bubu/releases/tag/v1.1.0) et importez ses scènes avant de passer à la 1.2.0.
+**Installation manuelle antérieure au manifeste.** Conservez les fichiers sous `assets/POLARIS/polaris-station` et désactivez l’ancien module de vue séparé. Faites vérifier les chemins sur une copie avant la conversion.
+
+**Manœuvre interrompue.** Au virage, relancez **Convoyer un véhicule** et choisissez la sortie ou le retour au poste. Hors du tracé, replacez d’abord le véhicule sur un point indiqué. Une porte manquante ou en double doit être vérifiée par le MJ.
 
 ### Galeries et postes d’arrimage
 
@@ -74,6 +76,23 @@ Les six plans utilisent le même repère à **64 pixels par mètre**. Le cadrage
 [Signaler un problème](https://github.com/lbuisson/Polaris-Station-Bubu/issues) en précisant le pont, l’action et les versions de Foundry et de Polaris.
 
 ## Journal des modifications
+
+### 1.2.3 — 29 décembre 2026
+
+**Corrections**
+
+- Un trajet refuse de démarrer si une porte attendue manque ou existe en double. Le message indique son identifiant.
+- Après un arrêt au virage, relancez Convoyer un véhicule. Le MJ peut repartir vers la sortie ou revenir au poste. Les portes et les obstacles sont vérifiés à nouveau.
+
+**Migration et mise à jour**
+
+- Depuis une station déjà importée en 1.2.x, rechargez le monde après la mise à jour. Aucun nouvel import nécessaire.
+- Depuis la 1.0.0 ou la 1.1.0, sauvegardez votre monde et essayez la reprise sur une copie. Ramenez les véhicules au poste. Dans Importer la station, utilisez Vérifier sans modifier avant d’importer. Les scènes reconnues peuvent être reprises directement. La frégate Sirène remplace la corvette standard du N4. Son ancienne fiche est conservée.
+- Si un conflit est signalé, vérifiez le pont indiqué. Ne supprimez pas de personnalisation pour forcer la reprise. En cas d’interruption pendant les écritures, restaurez la sauvegarde.
+
+**Compatibilité**
+
+- Foundry VTT 14.371 et Polaris 3.1. Les compendiums de véhicules restent facultatifs. La reprise au virage concerne deux Titan et les quatre Remora.
 
 ### 1.2.2 — 28 décembre 2026
 
