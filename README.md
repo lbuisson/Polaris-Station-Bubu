@@ -14,7 +14,7 @@
 
 Six ponts jouables dans **Foundry VTT 14** avec le système **Polaris 3.1** (`polaris31`). Explorez les 341 espaces depuis le garage des Titan jusqu’à la passerelle de commandement. La visite en ligne est accessible à toute personne disposant du lien, sans compte GitHub ni installation de Foundry.
 
-**Version 1.2.3** · Le MJ peut vérifier ses ponts avant import et reprendre les manœuvres au virage. [Lire les notes de version](https://github.com/lbuisson/Polaris-Station-Bubu/releases/tag/v1.2.3).
+**Version 1.2.4** · Contrôlez les accès et sécurisez les transferts entre ponts. [Lire les notes de version](https://github.com/lbuisson/Polaris-Station-Bubu/releases/tag/v1.2.4).
 
 ## Installer le module
 
@@ -71,11 +71,33 @@ Les six plans utilisent le même repère à **64 pixels par mètre**. Le cadrage
 
 **Convoyage.** Sélectionnez un véhicule à son poste. Dégagez le trajet. Fermez la porte du manchon pour le Néolith, le Vestal ou la Sirène, ou ouvrez les portes traversées pour les autres véhicules. Lancez la macro et attendez l’arrêt avant le retour. Pour l’arrimage manuel, relâchez le pion à 75 cm ou moins de son poste libre avec les sas dans la bonne position.
 
-**Transfert.** Sélectionnez un personnage dans une cabine A ou B ou sur un palier S1 ou S2. Ouvrez les portes nécessaires aux deux niveaux. Lancez la macro de changement de pont et choisissez le niveau voisin.
+**Transfert entre ponts.** Le MJ actif sélectionne un personnage dans une cabine A ou B ou sur un escalier S1 ou S2. Ouvrez les portes aux deux extrémités pour les ascenseurs. Seul le N6 comporte des portes d’escalier. Lancez **Changer de pont** et choisissez un niveau voisin. Si deux scènes contiennent le même identifiant de pion après une interruption, vérifiez les deux fiches avant toute reprise. Le module bloque un nouveau passage de ce pion.
+
+**Diagnostic.** Dans **Importer la station**, cliquez sur **Vérifier sans modifier**. Pour un plan actuel, distinguez les accès à vérifier des écarts locaux. Une orientation ou une position différente peut simplement indiquer une manœuvre en cours. Les contrôles portent sur les portes référencées et les véhicules de la station. Les autres aménagements restent à vérifier par le MJ.
+
+**Néolith.** La coque est donnée pour 45 m de long et 4 m de diamètre. Le pion occupe 45 × 9,16 m sur le plan, dessin compris. Le convoyage vérifie le passage réservé et l’emprise orientée des obstacles. L’arrimage vérifie la place libre avec les dimensions des pions. Le diamètre de coque ne remplace pas cette emprise.
 
 [Signaler un problème](https://github.com/lbuisson/Polaris-Station-Bubu/issues) en précisant le pont, l’action et les versions de Foundry et de Polaris.
 
 ## Journal des modifications
+
+### 1.2.4 — 30 décembre 2026
+
+**Corrections**
+
+- Changer de pont contrôle les deux paliers et signale les scènes ambiguës ou les portes manquantes, déplacées ou dupliquées. Si plusieurs MJ sont connectés, seul le MJ actif désigné par Foundry peut transférer un personnage.
+- Le passage conserve l’identifiant du pion. Si Foundry annule le retrait au départ, la copie intacte créée à l’arrivée est retirée. Si le résultat est incertain, vérifiez les deux scènes et les identifiants indiqués avant de reprendre.
+- Vérifier sans modifier distingue la révision du plan, les accès et les écarts locaux des véhicules. Un véhicule absent peut correspondre à un choix du MJ. Le contrôle ne le recrée pas.
+- Le journal de la Station peut s’ouvrir après une attente si la file commune reste bloquée et qu’aucun autre journal n’est visible. Cette reprise concerne la fenêtre de la Station uniquement.
+- Les descriptions de secours du Néolith et du Vestal reprennent celles des Compendiums 0.88.0. Les fiches existantes et les dimensions des pions sont conservées.
+
+**Migration et mise à jour**
+
+- Depuis la 1.2.x, terminez les transferts, mettez le module à jour et rechargez le monde. Aucun nouvel import nécessaire. Pour les ponts antérieurs, sauvegardez le monde et vérifiez la reprise sur une copie.
+
+**Compatibilité**
+
+- Foundry VTT 14.371 et Polaris 3.1. Les autres modules restent facultatifs.
 
 ### 1.2.3 — 29 décembre 2026
 
