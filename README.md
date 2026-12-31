@@ -10,13 +10,23 @@
 
 [💗 Soutenir mon travail sur GitHub Sponsors](https://github.com/sponsors/lbuisson?utm_source=chatgpt.com)
 
+**Version 1.2.4** · Contrôlez les accès et sécurisez les transferts entre ponts. [Lire les notes de version](https://github.com/lbuisson/Polaris-Station-Bubu/releases/tag/v1.2.4).
+
+[Présentation](#présentation-rapide) · [Installation](#installation-et-mise-à-jour) · [Manuel](#manuel-utilisateur) · [Journal](#journal-des-modifications) · [Crédits](#crédits)
+
+## Présentation rapide
+
 [![La station et la plaine abyssale vues depuis le nord-est](station.jpg)](https://polaris-station.sleek-chime-8666.chatgpt.site/)
 
 Six ponts jouables dans **Foundry VTT 14** avec le système **Polaris 3.1** (`polaris31`). Explorez les 341 espaces depuis le garage des Titan jusqu’à la passerelle de commandement. La visite en ligne est accessible à toute personne disposant du lien, sans compte GitHub ni installation de Foundry.
 
-**Version 1.2.4** · Contrôlez les accès et sécurisez les transferts entre ponts. [Lire les notes de version](https://github.com/lbuisson/Polaris-Station-Bubu/releases/tag/v1.2.4).
+- **Administrateur** — [Installer le module](#installer-le-module) sur le serveur.
+- **MJ** — Si vos scènes sont déjà en 1.2.x, [vérifiez les accès](#vérifier-les-accès) sans réimporter les ponts.
+- **Joueur** — [Repérez votre pont](#en-jeu), puis demandez le transfert au MJ depuis la cabine ou l’escalier.
 
-## Installer le module
+## Installation et mise à jour
+
+### Installer le module
 
 Le MJ ou l’administrateur du serveur installe le module une seule fois. Les joueurs rejoignent ensuite la partie normalement.
 
@@ -31,9 +41,11 @@ https://github.com/lbuisson/Polaris-Station-Bubu/releases/latest/download/module
 4. En MJ, ouvrez **Configurer les options → Polaris-Station-Abyssale-Bubu → Importer la station**, puis **Importer les six ponts**.
 5. Ouvrez le dossier **polaris-station** dans les scènes. Glissez les macros **Polaris · Convoyer un véhicule** et **Polaris · Changer de pont** sur votre barre de raccourcis.
 
-Le module intègre le cadrage et l’arrimage. Laissez-le installé et actif pour conserver les ressources des scènes et les macros. Le ZIP et le manifeste figurent aussi dans la [dernière publication](https://github.com/lbuisson/Polaris-Station-Bubu/releases/latest). Les archives automatiques « Source code » de GitHub contiennent uniquement les fichiers du dépôt de diffusion.
+Le module intègre le cadrage et l’arrimage. Laissez-le installé et actif pour conserver les ressources des scènes et les macros. Le [ZIP 1.2.4](https://github.com/lbuisson/Polaris-Station-Bubu/releases/download/v1.2.4/Polaris-Station-Abyssale-Bubu-1.2.4.zip) et le manifeste figurent aussi dans la [dernière publication](https://github.com/lbuisson/Polaris-Station-Bubu/releases/latest). Les archives automatiques « Source code » de GitHub contiennent uniquement les fichiers du dépôt de diffusion.
 
 ### Mettre à jour une station existante
+
+Sauvegardez le monde et vos scènes personnalisées avant la mise à jour.
 
 **Depuis des scènes 1.2.x**, mettez à jour le module par son manifeste habituel et rechargez le monde. Aucun nouvel import nécessaire.
 
@@ -42,6 +54,52 @@ Le module intègre le cadrage et l’arrimage. Laissez-le installé et actif pou
 **Installation manuelle antérieure au manifeste.** Conservez les fichiers sous `assets/POLARIS/polaris-station` et désactivez l’ancien module de vue séparé. Faites vérifier les chemins sur une copie avant la conversion.
 
 **Manœuvre interrompue.** Au virage, relancez **Convoyer un véhicule** et choisissez la sortie ou le retour au poste. Hors du tracé, replacez d’abord le véhicule sur un point indiqué. Une porte manquante ou en double doit être vérifiée par le MJ.
+
+## Manuel utilisateur
+
+### En jeu
+
+Les six plans utilisent le même repère à **64 pixels par mètre**. Le cadrage suit les changements de pont. La [carte interactive](https://polaris-station.sleek-chime-8666.chatgpt.site/#niveaux) permet de préparer une séance.
+
+| Pont | Lieux et accès |
+| --- | --- |
+| N6 | Commandement, sécurité, entraînement et infirmerie |
+| N5 | Quartiers des officiers, sas des armures et hangar des quatre Remora |
+| N4 | Ambassades, salle de bal, arène aquatique et frégate Sirène |
+| N3 | Habitations, boutiques, bains et clinique |
+| N2 | Port, capitainerie, cale sèche, Néolith, Vestal et Swordfish |
+| N1 | Machines, ateliers, conduites et rampe des six Titan |
+
+### Convoyer un véhicule
+
+Sélectionnez un véhicule à son poste. Dégagez le trajet. Fermez la porte du manchon pour le Néolith, le Vestal ou la Sirène, ou ouvrez les portes traversées pour les autres véhicules. Lancez la macro et attendez l’arrêt avant le retour. Pour l’arrimage manuel, relâchez le pion à 75 cm ou moins de son poste libre avec les sas dans la bonne position.
+
+![La Sirène au N4, reliée à la galerie par le sas tribord au milieu de la coque](docs/sirene-1.2.4.jpg)
+
+*Foundry 14.371 · Station 1.2.4. Au N4, repérez le raccord de la galerie à tribord. Fermez la porte du manchon avant de lancer le convoyage.*
+
+### Changer de pont
+
+Le MJ actif sélectionne un personnage dans une cabine A ou B ou sur un escalier S1 ou S2. Ouvrez les portes aux deux extrémités pour les ascenseurs. Seul le N6 comporte des portes d’escalier. Lancez **Changer de pont** et choisissez un niveau voisin. Si deux scènes contiennent le même identifiant de pion après une interruption, vérifiez les deux fiches avant toute reprise. Le module bloque un nouveau passage de ce pion.
+
+**Exemple du N2 au N3.** Le joueur amène le personnage dans la cabine A et indique le pont souhaité. Le MJ actif vérifie les deux portes, sélectionne le pion et choisit le N3. À l’arrivée, vérifiez que le pion est présent une seule fois. Si une porte manque ou si deux scènes correspondent au même palier, contrôlez les accès avant de recommencer.
+
+### Vérifier les accès
+
+Dans **Importer la station**, cliquez sur **Vérifier sans modifier**. Pour un plan actuel, distinguez les accès à vérifier des écarts locaux. Une orientation ou une position différente peut simplement indiquer une manœuvre en cours. Les contrôles portent sur les portes référencées et les véhicules de la station. Les autres aménagements restent à vérifier par le MJ.
+
+**Néolith.** La coque est donnée pour 45 m de long et 4 m de diamètre. Le pion occupe 45 × 9,16 m sur le plan, dessin compris. Le convoyage vérifie le passage réservé et l’emprise orientée des obstacles. L’arrimage vérifie la place libre avec les dimensions des pions. Le diamètre de coque ne remplace pas cette emprise.
+
+<details>
+<summary>Journal du MJ en 1.2.4</summary>
+
+Pour relire les notes hors ligne, ouvrez **Paramètres de la partie → Polaris-Station-Abyssale-Bubu → Journal des modifications** avec un compte MJ. Les joueurs ne reçoivent pas cette fenêtre.
+
+![Fenêtre de la Station avec les contrôles d’accès et la migration vers la 1.2.4](docs/journal-1.2.4.jpg)
+
+*Capture du compte MJ en monde de démonstration. Après une mise à jour de plusieurs modules, fermez chaque journal pour lire le suivant.*
+
+</details>
 
 ### Galeries et postes d’arrimage
 
@@ -55,27 +113,6 @@ Les galeries nord du Néolith et de la Sirène ont une portée nominale de 117 m
 | N2 · voyageurs | 95 m | Vestal par le dessus |
 | N4 · ambassades | 117 m | Frégate Sirène à tribord, au milieu de sa coque de 125 m |
 | N5 · chasseurs | 49 m | Deux bras dorsaux dans le hangar des Remora |
-
-## En jeu
-
-Les six plans utilisent le même repère à **64 pixels par mètre**. Le cadrage suit les changements de pont. La [carte interactive](https://polaris-station.sleek-chime-8666.chatgpt.site/#niveaux) permet de préparer une séance.
-
-| Pont | Lieux et accès |
-| --- | --- |
-| N6 | Commandement, sécurité, entraînement et infirmerie |
-| N5 | Quartiers des officiers, sas des armures et hangar des quatre Remora |
-| N4 | Ambassades, salle de bal, arène aquatique et frégate Sirène |
-| N3 | Habitations, boutiques, bains et clinique |
-| N2 | Port, capitainerie, cale sèche, Néolith, Vestal et Swordfish |
-| N1 | Machines, ateliers, conduites et rampe des six Titan |
-
-**Convoyage.** Sélectionnez un véhicule à son poste. Dégagez le trajet. Fermez la porte du manchon pour le Néolith, le Vestal ou la Sirène, ou ouvrez les portes traversées pour les autres véhicules. Lancez la macro et attendez l’arrêt avant le retour. Pour l’arrimage manuel, relâchez le pion à 75 cm ou moins de son poste libre avec les sas dans la bonne position.
-
-**Transfert entre ponts.** Le MJ actif sélectionne un personnage dans une cabine A ou B ou sur un escalier S1 ou S2. Ouvrez les portes aux deux extrémités pour les ascenseurs. Seul le N6 comporte des portes d’escalier. Lancez **Changer de pont** et choisissez un niveau voisin. Si deux scènes contiennent le même identifiant de pion après une interruption, vérifiez les deux fiches avant toute reprise. Le module bloque un nouveau passage de ce pion.
-
-**Diagnostic.** Dans **Importer la station**, cliquez sur **Vérifier sans modifier**. Pour un plan actuel, distinguez les accès à vérifier des écarts locaux. Une orientation ou une position différente peut simplement indiquer une manœuvre en cours. Les contrôles portent sur les portes référencées et les véhicules de la station. Les autres aménagements restent à vérifier par le MJ.
-
-**Néolith.** La coque est donnée pour 45 m de long et 4 m de diamètre. Le pion occupe 45 × 9,16 m sur le plan, dessin compris. Le convoyage vérifie le passage réservé et l’emprise orientée des obstacles. L’arrimage vérifie la place libre avec les dimensions des pions. Le diamètre de coque ne remplace pas cette emprise.
 
 [Signaler un problème](https://github.com/lbuisson/Polaris-Station-Bubu/issues) en précisant le pont, l’action et les versions de Foundry et de Polaris.
 
