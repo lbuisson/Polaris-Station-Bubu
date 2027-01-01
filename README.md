@@ -10,7 +10,7 @@
 
 [💗 Soutenir mon travail sur GitHub Sponsors](https://github.com/sponsors/lbuisson?utm_source=chatgpt.com)
 
-**Version 1.3.1** · Le journal du MJ reprend la présentation des autres modules Polaris. [Lire les notes de version](https://github.com/lbuisson/Polaris-Station-Bubu/releases/tag/v1.3.1).
+**Version 1.3.2** · Retrouvez les scènes, les véhicules et les macros dans **Polaris-Station-Bubu**. [Lire les notes de version](https://github.com/lbuisson/Polaris-Station-Bubu/releases/tag/v1.3.2).
 
 [Présentation](#présentation-rapide) · [Installation](#installation-et-mise-à-jour) · [Manuel](#manuel-utilisateur) · [Journal](#journal-des-modifications) · [Crédits](#crédits)
 
@@ -39,15 +39,17 @@ https://github.com/lbuisson/Polaris-Station-Bubu/releases/latest/download/module
 
 3. Attendez la fin du téléchargement (environ 1 Go). Dans un monde **Polaris 3.1**, ouvrez **Gérer les modules**, activez **Polaris-Station-Abyssale-Bubu** et enregistrez. Si vous avez les compendiums Polaris, activez-les avant l’import pour utiliser leurs fiches de véhicules. Les six modèles disposent aussi de fiches de secours.
 4. En MJ, ouvrez **Configurer les options → Polaris-Station-Abyssale-Bubu → Importer la station**, puis **Importer les six ponts**.
-5. Ouvrez le dossier **polaris-station** dans les scènes. Glissez les macros **Polaris · Convoyer un véhicule** et **Polaris · Changer de pont** sur votre barre de raccourcis.
+5. Retrouvez **Polaris-Station-Bubu** dans Scènes, Acteurs et Macros. Glissez les macros **Polaris · Convoyer un véhicule** et **Polaris · Changer de pont** sur votre barre de raccourcis.
 
-Le module intègre le cadrage et l’arrimage. Laissez-le installé et actif pour conserver les ressources des scènes et les macros. Le [ZIP 1.3.1](https://github.com/lbuisson/Polaris-Station-Bubu/releases/download/v1.3.1/Polaris-Station-Abyssale-Bubu-1.3.1.zip) et le manifeste figurent aussi dans la [dernière publication](https://github.com/lbuisson/Polaris-Station-Bubu/releases/latest). Les archives automatiques « Source code » de GitHub contiennent uniquement les fichiers du dépôt de diffusion.
+Le module intègre le cadrage et l’arrimage. Laissez-le installé et actif pour conserver les ressources des scènes et les macros. Le [ZIP stable 1.3.2](https://github.com/lbuisson/Polaris-Station-Bubu/releases/download/v1.3.2/Polaris-Station-Abyssale-Bubu-1.3.2.zip) et le manifeste figurent aussi dans la [dernière publication](https://github.com/lbuisson/Polaris-Station-Bubu/releases/latest). Les archives automatiques « Source code » de GitHub contiennent uniquement les fichiers du dépôt de diffusion.
 
 ### Mettre à jour une station existante
 
 Sauvegardez le monde et vos scènes personnalisées avant la mise à jour.
 
-**Depuis la 1.3.0 ou des scènes 1.2.x**, terminez les manœuvres, mettez à jour le module par son manifeste habituel et rechargez le monde. Aucun nouvel import nécessaire.
+**Classement en 1.3.2.** Pour une station déjà importée, ouvrez **Configurer les options → Polaris-Station-Abyssale-Bubu → Importer la station → Classer les dossiers existants**. Une seule personne MJ doit effectuer cette opération. Elle renomme le dossier de scènes d’origine et range les documents de la Station restés à la racine. Elle conserve les identifiants, les pions et les classements personnalisés. Si un dossier personnel porte déjà le nom prévu à la racine, le classement s’interrompt avant toute modification. Vérifiez ce dossier avant de le renommer. Aucun réimport nécessaire.
+
+**Depuis les versions 1.3.x ou 1.2.x**, terminez les manœuvres, mettez à jour le module par son manifeste habituel et rechargez le monde. Aucun nouvel import nécessaire.
 
 **Depuis les scènes 1.0.0 ou 1.1.0**, ramenez les véhicules à leur poste et sauvegardez le monde. Essayez la mise à jour sur une copie isolée. En MJ, ouvrez **Configurer les options → Polaris-Station-Abyssale-Bubu → Importer la station → Vérifier sans modifier**. Vérifiez le bilan. Si les ponts sont reconnus, lancez **Importer les six ponts**. Contrôlez les aménagements des N1, N2, N4 et N5 et le remplacement de la corvette standard par la Sirène. En cas de conflit, conservez vos personnalisations et demandez une reprise assistée. En cas d’interruption pendant l’écriture, restaurez la copie de sauvegarde. Ces consignes remplacent les étapes des anciens journaux.
 
@@ -99,11 +101,11 @@ Dans **Importer la station**, cliquez sur **Vérifier sans modifier**. Pour un p
 **Néolith.** La coque est donnée pour 45 m de long et 4 m de diamètre. Le pion occupe 45 × 9,16 m sur le plan, dessin compris. Le convoyage vérifie le passage réservé et l’emprise orientée des obstacles. L’arrimage vérifie la place libre avec les dimensions des pions. Le diamètre de coque ne remplace pas cette emprise.
 
 <details>
-<summary>Journal du MJ en 1.3.1</summary>
+<summary>Journal du MJ en 1.3.2</summary>
 
 Pour relire les notes hors ligne, ouvrez **Paramètres de la partie → Polaris-Station-Abyssale-Bubu → Journal des modifications** avec un compte MJ. Les joueurs ne reçoivent pas cette fenêtre.
 
-![Journal de la Station avec le bandeau Ω et les versions dépliables](docs/journal-1.3.1.png)
+![Journal de la Station avec le bandeau Ω et les versions dépliables](docs/journal-1.3.2.png)
 
 *Aperçu du journal du MJ. Sélectionnez une version pour afficher ses notes. Après une mise à jour de plusieurs modules, fermez chaque journal pour lire le suivant.*
 
@@ -125,6 +127,25 @@ Les galeries nord du Néolith et de la Sirène ont une portée nominale de 117 m
 [Signaler un problème](https://github.com/lbuisson/Polaris-Station-Bubu/issues) en précisant le pont, l’action et les versions de Foundry et de Polaris.
 
 ## Journal des modifications
+
+### 1.3.2 — 1 janvier 2027
+
+**Corrections**
+
+- Le dossier **Polaris-Station-Bubu** regroupe désormais les six ponts dans Scènes, les six fiches de véhicules dans Acteurs et les deux commandes dans Macros. Les quatorze pions conservent leurs liens avec les fiches.
+
+**Performances**
+
+- Le téléchargement est allégé par compression sans perte du fond marin et des fichiers du module. Les plans et les trois vues 4K conservent leur définition.
+
+**Migration et mise à jour**
+
+- MJ, sauvegardez le monde avant la mise à jour. Pour une station déjà installée, ouvrez **Configurer les options → Importer la station → Classer les dossiers existants**. Le classement se fait sur demande, sans réimporter les scènes.
+- Les documents rangés dans vos propres dossiers y restent. En cas de conflit, vérifiez les noms signalés avant de relancer le classement.
+
+**Compatibilité**
+
+- Foundry VTT 14 et Polaris 3.1. Les compendiums restent facultatifs.
 
 ### 1.3.1 — 1 janvier 2027
 
