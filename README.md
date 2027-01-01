@@ -10,7 +10,7 @@
 
 [💗 Soutenir mon travail sur GitHub Sponsors](https://github.com/sponsors/lbuisson?utm_source=chatgpt.com)
 
-**Version 1.2.4** · Contrôlez les accès et sécurisez les transferts entre ponts. [Lire les notes de version](https://github.com/lbuisson/Polaris-Station-Bubu/releases/tag/v1.2.4).
+**Version 1.3.0** · Retrouvez un lieu ou un véhicule et vérifiez son accès dans « Repères de la station ». [Lire les notes de version](https://github.com/lbuisson/Polaris-Station-Bubu/releases/tag/v1.3.0).
 
 [Présentation](#présentation-rapide) · [Installation](#installation-et-mise-à-jour) · [Manuel](#manuel-utilisateur) · [Journal](#journal-des-modifications) · [Crédits](#crédits)
 
@@ -41,13 +41,13 @@ https://github.com/lbuisson/Polaris-Station-Bubu/releases/latest/download/module
 4. En MJ, ouvrez **Configurer les options → Polaris-Station-Abyssale-Bubu → Importer la station**, puis **Importer les six ponts**.
 5. Ouvrez le dossier **polaris-station** dans les scènes. Glissez les macros **Polaris · Convoyer un véhicule** et **Polaris · Changer de pont** sur votre barre de raccourcis.
 
-Le module intègre le cadrage et l’arrimage. Laissez-le installé et actif pour conserver les ressources des scènes et les macros. Le [ZIP 1.2.4](https://github.com/lbuisson/Polaris-Station-Bubu/releases/download/v1.2.4/Polaris-Station-Abyssale-Bubu-1.2.4.zip) et le manifeste figurent aussi dans la [dernière publication](https://github.com/lbuisson/Polaris-Station-Bubu/releases/latest). Les archives automatiques « Source code » de GitHub contiennent uniquement les fichiers du dépôt de diffusion.
+Le module intègre le cadrage et l’arrimage. Laissez-le installé et actif pour conserver les ressources des scènes et les macros. Le [ZIP 1.3.0](https://github.com/lbuisson/Polaris-Station-Bubu/releases/download/v1.3.0/Polaris-Station-Abyssale-Bubu-1.3.0.zip) et le manifeste figurent aussi dans la [dernière publication](https://github.com/lbuisson/Polaris-Station-Bubu/releases/latest). Les archives automatiques « Source code » de GitHub contiennent uniquement les fichiers du dépôt de diffusion.
 
 ### Mettre à jour une station existante
 
 Sauvegardez le monde et vos scènes personnalisées avant la mise à jour.
 
-**Depuis des scènes 1.2.x**, mettez à jour le module par son manifeste habituel et rechargez le monde. Aucun nouvel import nécessaire.
+**Depuis des scènes 1.2.x**, terminez les manœuvres, mettez à jour le module par son manifeste habituel et rechargez le monde. Aucun nouvel import nécessaire.
 
 **Depuis les scènes 1.0.0 ou 1.1.0**, ramenez les véhicules à leur poste et sauvegardez le monde. Essayez la mise à jour sur une copie isolée. En MJ, ouvrez **Configurer les options → Polaris-Station-Abyssale-Bubu → Importer la station → Vérifier sans modifier**. Vérifiez le bilan. Si les ponts sont reconnus, lancez **Importer les six ponts**. Contrôlez les aménagements des N1, N2, N4 et N5 et le remplacement de la corvette standard par la Sirène. En cas de conflit, conservez vos personnalisations et demandez une reprise assistée. En cas d’interruption pendant l’écriture, restaurez la copie de sauvegarde. Ces consignes remplacent les étapes des anciens journaux.
 
@@ -69,6 +69,14 @@ Les six plans utilisent le même repère à **64 pixels par mètre**. Le cadrage
 | N3 | Habitations, boutiques, bains et clinique |
 | N2 | Port, capitainerie, cale sèche, Néolith, Vestal et Swordfish |
 | N1 | Machines, ateliers, conduites et rampe des six Titan |
+
+### Repères de la station · MJ
+
+Dans les **outils des pions**, cliquez sur le repère de localisation. Essayez « clinique », « Titan 3 », « quai nord » ou « N2:CAP ». Le panneau couvre les 341 locaux, les 14 repères extérieurs et les 14 véhicules. La recherche ignore les accents. Les flèches changent la sélection, Entrée affiche le résultat et Échap ferme le panneau.
+
+- **Voir** consulte le pont localement. Un cercle temporaire indique la cible. Un véhicule est localisé par son pion actuel, même après déplacement. Une scène ou un mobile en double demande une vérification.
+- **Revenir** retrouve le pont, le centre et le zoom précédents. Les douze dernières vues restent dans la session du MJ.
+- **Vérifier l’accès** lit les portes ou les obstacles au moment du clic. Recommencez si la situation change. La macro de convoyage refait ses contrôles. Un accès libre ne garantit ni la pression du sas ni la possibilité d’embarquer.
 
 ### Convoyer un véhicule
 
@@ -117,6 +125,21 @@ Les galeries nord du Néolith et de la Sirène ont une portée nominale de 117 m
 [Signaler un problème](https://github.com/lbuisson/Polaris-Station-Bubu/issues) en précisant le pont, l’action et les versions de Foundry et de Polaris.
 
 ## Journal des modifications
+
+### 1.3.0 — 1 janvier 2027
+
+**Nouveautés**
+
+- MJ, ouvrez « Repères de la station » dans les outils des pions. Recherchez un lieu, un accès ou un véhicule. « Voir » centre votre écran sur le résultat et « Revenir » restaure le pont et le zoom précédents.
+- « Vérifier l’accès » indique les portes du lieu ou les obstacles du trajet. Utilisez ensuite les macros habituelles pour agir. Le diagnostic ne déplace aucun pion.
+
+**Migration et mise à jour**
+
+- Depuis la 1.2.x, terminez les manœuvres, sauvegardez le monde et rechargez-le après la mise à jour. Aucun réimport des scènes. Testez les anciens ponts sur une copie avant reprise.
+
+**Compatibilité**
+
+- Foundry VTT 14 et Polaris 3.1. Compendiums et modules complémentaires facultatifs.
 
 ### 1.2.4 — 30 décembre 2026
 
