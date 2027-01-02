@@ -21,7 +21,7 @@
 Six ponts jouables dans **Foundry VTT 14** avec le système **Polaris 3.1** (`polaris31`). Explorez les 341 espaces depuis le garage des Titan jusqu’à la passerelle de commandement. La visite en ligne est accessible à toute personne disposant du lien, sans compte GitHub ni installation de Foundry.
 
 - **Administrateur** — [Installer le module](#installer-le-module) sur le serveur.
-- **MJ** — Si vos scènes sont déjà en 1.2.x, [vérifiez les accès](#vérifier-les-accès) sans réimporter les ponts.
+- **MJ** — [Classez les dossiers en 1.3.2](#classer-une-station-déjà-installée), puis [vérifiez les accès](#vérifier-les-accès) sans réimporter les ponts.
 - **Joueur** — [Repérez votre pont](#en-jeu), puis demandez le transfert au MJ depuis la cabine ou l’escalier.
 
 ## Installation et mise à jour
@@ -47,9 +47,21 @@ Le module intègre le cadrage et l’arrimage. Laissez-le installé et actif pou
 
 Sauvegardez le monde et vos scènes personnalisées avant la mise à jour.
 
-**Classement en 1.3.2.** Pour une station déjà importée, ouvrez **Configurer les options → Polaris-Station-Abyssale-Bubu → Importer la station → Classer les dossiers existants**. Une seule personne MJ doit effectuer cette opération. Elle renomme le dossier de scènes d’origine et range les documents de la Station restés à la racine. Elle conserve les identifiants, les pions et les classements personnalisés. Si un dossier personnel porte déjà le nom prévu à la racine, le classement s’interrompt avant toute modification. Vérifiez ce dossier avant de le renommer. Aucun réimport nécessaire.
-
 **Depuis les versions 1.3.x ou 1.2.x**, terminez les manœuvres, mettez à jour le module par son manifeste habituel et rechargez le monde. Aucun nouvel import nécessaire.
+
+#### Classer une station déjà installée
+
+1. **MJ** — Ouvrez **Configurer les options → Polaris-Station-Abyssale-Bubu → Importer la station**. Une seule personne effectue le classement.
+2. Choisissez **Classer les dossiers existants**. Le module renomme son dossier de scènes d’origine et range les documents de la Station restés à la racine. Il conserve les identifiants, les pions et vos classements personnalisés.
+3. Après **Classement terminé.**, vérifiez le dossier **Polaris-Station-Bubu** dans chacun des répertoires **Scènes**, **Acteurs** et **Macros**. Si vous relancez la commande sans changement, **Aucun document à reclasser.** confirme que le rangement est à jour.
+
+![Classement terminé dans la fenêtre d’import. Le bouton de classement se trouve au-dessus du diagnostic et de l’import des ponts.](docs/classement-1.3.2.png)
+
+*Station 1.3.2 · Capture du MJ sous Foundry 14.371. Pour ranger une station existante, utilisez le premier bouton. Le bouton du bas importe les six ponts.*
+
+**Un dossier personnel porte déjà ce nom à la racine ?** Le module interrompt le classement avant toute modification. Vérifiez le contenu du dossier en conflit, donnez-lui un autre nom si nécessaire, puis relancez le classement.
+
+#### Reprendre une ancienne installation
 
 **Depuis les scènes 1.0.0 ou 1.1.0**, ramenez les véhicules à leur poste et sauvegardez le monde. Essayez la mise à jour sur une copie isolée. En MJ, ouvrez **Configurer les options → Polaris-Station-Abyssale-Bubu → Importer la station → Vérifier sans modifier**. Vérifiez le bilan. Si les ponts sont reconnus, lancez **Importer les six ponts**. Contrôlez les aménagements des N1, N2, N4 et N5 et le remplacement de la corvette standard par la Sirène. En cas de conflit, conservez vos personnalisations et demandez une reprise assistée. En cas d’interruption pendant l’écriture, restaurez la copie de sauvegarde. Ces consignes remplacent les étapes des anciens journaux.
 
